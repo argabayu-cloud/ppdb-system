@@ -2,7 +2,7 @@
 
 Aplikasi web *full-stack* untuk mendigitalisasi proses pendaftaran calon siswa, verifikasi berkas administrasi, hingga pengumuman hasil seleksi Penerimaan Peserta Didik Baru (PPDB) secara terpusat.
 
-🔗 **Live Demo:** *(Isi URL deploy di sini setelah online)*
+🔗 **Live Demo:** *https://ppdb-system.vercel.app/*
 
 ---
 
